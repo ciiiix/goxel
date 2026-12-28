@@ -2,7 +2,7 @@
 Goxel
 =====
 
-版本 0.15.1
+版本 0.15.2
 
 作者：Guillaume Chereau <guillaume@noctua-software.com>
 

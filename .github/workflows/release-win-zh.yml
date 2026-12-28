@@ -58,10 +58,10 @@ jobs:
       - name: Publish GitHub Release
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v0.15.1-zh-cn
-          name: Goxel 0.15.1 简体中文版 (Windows x86_64)
+          tag_name: v0.15.2-zh-cn
+          name: Goxel 0.15.2 简体中文版 (Windows x86_64)
           body: |
-            Goxel 0.15.1 简体中文汉化版，Windows 64 位预编译包。
+            Goxel 0.15.2 简体中文汉化版，Windows 64 位预编译包。
 
             - 完整简体中文界面（编辑 → 设置 → 语言 → 简体中文）
             - 内嵌精简 Noto Sans SC 中文字体，无需系统字体支持
