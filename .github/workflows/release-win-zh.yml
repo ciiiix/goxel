@@ -36,7 +36,8 @@ jobs:
         env:
           CC: gcc
           CXX: g++
-        run: make release
+        # GCC 16 adds new warnings; keep -Werror off for the packaged build.
+        run: scons -j 4 mode=release werror=0
 
       - name: Package zh_CN Windows zip
         run: |
