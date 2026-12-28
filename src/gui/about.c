@@ -23,8 +23,8 @@ int gui_about_popup(void *data)
     gui_text("Goxel " GOXEL_VERSION_STR);
     gui_text("Copyright © 2015-2022 Guillaume Chereau");
     gui_text("<guillaume@noctua-software.com>");
-    gui_text("All right reserved");
-    if (!DEFINED(GOXEL_MOBILE)) gui_text("GPL 3 License");
+    gui_text(_("All right reserved"));
+    if (!DEFINED(GOXEL_MOBILE)) gui_text(_("GPL 3 License"));
     gui_text("http://guillaumechereau.github.io/goxel");
 
     if (gui_collapsing_header(_("Credits"), true)) {
@@ -61,8 +61,8 @@ int gui_about_scripts_popup(void *data)
         snprintf(dir, sizeof(dir), "%s/scripts", sys_get_user_dir());
     }
 
-    gui_text("Starting from version 0.12.0 Goxel adds experimental support "
-             "for javascript plugins.");
+    gui_text(_("Starting from version 0.12.0 Goxel adds experimental support "
+               "for javascript plugins."));
     gui_text(_("Add your own scripts in the directory:\n%s."), dir);
     gui_text(_("See some examples at %s."), examples_url);
     return gui_button(_("OK"), 0, 0);

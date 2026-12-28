@@ -125,7 +125,7 @@ static int gui(filter_t *filter)
     gui_group_begin(NULL);
     axis = axis_selection_box();
     gui_checkbox(
-        "Current layer only",
+        _("Current layer only"),
         &mirror_props->current_only,
         "If checked, only voxels on the current layer will be mirrored.\n"
         "If unchecked, voxels on all layers will be mirrored."

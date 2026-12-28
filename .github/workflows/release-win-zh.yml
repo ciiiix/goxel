@@ -1,0 +1,68 @@
+name: Build Windows (简体中文版)
+
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - 'v*-zh*'
+
+permissions:
+  contents: write
+
+jobs:
+  windows_zh:
+    runs-on: windows-latest
+    defaults:
+      run:
+        shell: msys2 {0}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: msys2/setup-msys2@v2
+        with:
+          msystem: MINGW64
+          update: true
+          install: >-
+            mingw-w64-x86_64-gcc
+            mingw-w64-x86_64-glfw
+            mingw-w64-x86_64-libtre-git
+            mingw-w64-x86_64-libpng
+            scons
+            make
+            git
+            zip
+
+      - name: Build Goxel (release)
+        run: make release
+
+      - name: Package zh_CN Windows zip
+        run: |
+          mkdir -p dist/Goxel-zh_CN-win64/locale
+          cp goxel.exe dist/Goxel-zh_CN-win64/
+          cp README_zh_CN.md COPYING dist/Goxel-zh_CN-win64/
+          cp po/zh_CN.po dist/Goxel-zh_CN-win64/locale/
+          (cd dist && zip -r ../Goxel-zh_CN-win64.zip Goxel-zh_CN-win64)
+          ls -lh Goxel-zh_CN-win64.zip
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Goxel-zh_CN-win64
+          path: Goxel-zh_CN-win64.zip
+          if-no-files-found: error
+
+      - name: Publish GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v0.15.1-zh-cn
+          name: Goxel 0.15.1 简体中文版 (Windows x86_64)
+          body: |
+            Goxel 0.15.1 简体中文汉化版，Windows 64 位预编译包。
+
+            - 完整简体中文界面（编辑 → 设置 → 语言 → 简体中文）
+            - 内嵌精简 Noto Sans SC 中文字体，无需系统字体支持
+            - 静态链接，解压后直接运行 `Goxel-zh_CN-win64/goxel.exe`
+
+            包含：`goxel.exe`、`README_zh_CN.md`、`COPYING`、`locale/zh_CN.po`
+          files: Goxel-zh_CN-win64.zip
+          fail_on_unmatched_files: true

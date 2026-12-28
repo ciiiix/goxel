@@ -24,6 +24,7 @@
 static const tr_lang_t LANGUAGES[] = {
     { "en", "English" },
     { "fr", "Français" },
+    { "zh_CN", "简体中文" },
     {},
 };
 

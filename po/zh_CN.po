@@ -1,0 +1,870 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Goxel 0.15.1\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-28 11:15+0800\n"
+"PO-Revision-Date: 2026-12-28 11:15+0800\n"
+"Last-Translator: WorkBuddy\n"
+"Language-Team: Chinese (Simplified)\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: src/gui/menu.c:111
+msgid "2D Image"
+msgstr "2D 图像"
+
+#: src/gui/menu.c:163
+msgid "About"
+msgstr "关于"
+
+#: src/gui/menu.c:157
+msgid "About Scripts"
+msgstr "关于脚本"
+
+#: src/gui/layers_panel.c:79 src/gui/settings.c:202 src/gui/topbar.c:35 src/tools.c:130
+msgid "Add"
+msgstr "添加"
+
+#: src/tools/rect_select.c:61 src/tools/selection.c:88
+msgid "Add to Selection"
+msgstr "添加到选区"
+
+#: src/gui/about.c:66
+#, c-format
+msgid ""
+"Add your own scripts in the directory:\n"
+"%s."
+msgstr ""
+"将你自己的脚本放在以下目录：\n"
+"%s。"
+
+#: src/goxel.c:1646
+msgid "Adds selected area to the mask"
+msgstr "将选中区域添加到遮罩"
+
+#: src/goxel.c:1897
+msgid "Adds to the voxels"
+msgstr "添加体素"
+
+#: src/filters/colors.c:171
+msgid "Adjust Colors"
+msgstr "调整颜色"
+
+#: src/gui/about.c:26
+msgid "All right reserved"
+msgstr "保留所有权利"
+
+#: src/tools.c:198
+msgid "Alpha"
+msgstr "Alpha 通道"
+
+#: src/gui/cameras_panel.c:78 src/gui/light_panel.c:27 src/gui/render_panel.c:118
+msgid "Angle"
+msgstr "角度"
+
+#: src/tools.c:186
+msgid "Antialiasing"
+msgstr "抗锯齿"
+
+#: src/gui/view_panel.c:28
+msgid "Background"
+msgstr "背景"
+
+#: src/gui/view_panel.c:57
+msgid "Border"
+msgstr "边框"
+
+#: src/gui/layers_panel.c:150
+msgid "Bounded"
+msgstr "有边界"
+
+#: src/gui/snap_panel.c:44 src/gui/view_panel.c:30
+msgid "Box"
+msgstr "边界框"
+
+#: src/tools/brush.c:254
+msgid "Brush"
+msgstr "画笔"
+
+#: src/gui/app.c:94
+msgid "Cameras"
+msgstr "相机"
+
+#: src/goxel.c:1819 src/gui/quit.c:31
+msgid "Cancel"
+msgstr "取消"
+
+#: src/tools.c:82
+msgid "Cannot edit this layer"
+msgstr "无法编辑此图层"
+
+#: src/gui/edit_panel.c:33 src/gui/menu.c:131
+msgid "Clear"
+msgstr "清空"
+
+#: src/gui/debug_panel.c:36
+msgid "Clear undo history"
+msgstr "清空撤销历史"
+
+#: src/tools.c:63
+msgid "Click on a voxel to pick the color"
+msgstr "点击体素以拾取颜色"
+
+#: src/gui/layers_panel.c:59
+msgid "Clone"
+msgstr "克隆"
+
+#: src/gui/material_panel.c:62 src/gui/render_panel.c:101 src/gui/render_panel.c:84 src/tools.c:195
+msgid "Color"
+msgstr "颜色"
+
+#: src/tools/color_picker.c:40
+msgid "Color Picker"
+msgstr "取色器"
+
+#: src/gui/view_panel.c:34 src/tools/extrude.c:231 src/tools/fuzzy_select.c:99
+msgid "Colors"
+msgstr "颜色"
+
+#: src/filters/colors.c:147
+msgid "Contrast"
+msgstr "对比度"
+
+#: src/gui/about.c:44
+msgid "Contributors:"
+msgstr "贡献者："
+
+#: src/image.c:956
+msgid "Converts a layer into a volume"
+msgstr "将图层转换为体数据"
+
+#: src/gui/edit_panel.c:41 src/gui/menu.c:134
+msgid "Copy"
+msgstr "复制"
+
+#: src/tools/rect_select.c:60 src/tools/selection.c:87
+msgid "Create Selection"
+msgstr "创建选区"
+
+#: src/image.c:858
+msgid "Creates a linked copy of the selected layer"
+msgstr "为所选图层创建链接副本"
+
+#: src/goxel.c:1847
+msgid "Creates a new image (discards the current one)"
+msgstr "新建图像（会丢弃当前图像）"
+
+#: src/image.c:967
+msgid "Creates a shape layer"
+msgstr "创建形状图层"
+
+#: src/gui/about.c:30
+msgid "Credits"
+msgstr "鸣谢"
+
+#: src/gui/layers_panel.c:66 src/gui/layers_panel.c:70
+msgid "Crop"
+msgstr "裁剪"
+
+#: src/tools.c:145
+msgid "Cube"
+msgstr "立方体"
+
+#: src/filters/mirror.c:128 src/filters/wrap.c:157
+msgid "Current layer only"
+msgstr "仅当前图层"
+
+#: src/tools/plane.c:100
+msgid "Custom"
+msgstr "自定义"
+
+#: src/tools/plane.c:107
+msgid "Cut Above"
+msgstr "切除上方"
+
+#: src/tools/plane.c:110
+msgid "Cut Below"
+msgstr "切除下方"
+
+#: src/gui/edit_panel.c:35
+msgid "Cut as new layer"
+msgstr "剪切为新图层"
+
+#: src/goxel.c:1578
+msgid "Cuts the selected area into a new layer"
+msgstr "将选中区域剪切为新图层"
+
+#: src/tools.c:146
+msgid "Cylinder"
+msgstr "圆柱体"
+
+#: src/gui/app.c:101
+msgid "Debug"
+msgstr "调试"
+
+#: src/gui/settings.c:103
+msgid "Delete"
+msgstr "删除"
+
+#: src/tools/extrude.c:239
+msgid "Delta"
+msgstr "增量"
+
+#: src/goxel.c:1811
+msgid "Discard"
+msgstr "丢弃"
+
+#: src/goxel.c:1807
+msgid "Discard current image?"
+msgstr "丢弃当前图像？"
+
+#: src/gui/cameras_panel.c:52
+msgid "Distance"
+msgstr "距离"
+
+#: src/tools/extrude.c:138
+msgid "Drag a surface to extrude"
+msgstr "拖动表面以挤出"
+
+#: src/gizmos.c:149 src/gizmos.c:161
+msgid "Drag to move"
+msgstr "拖动以移动"
+
+#: src/gizmos.c:111 src/gizmos.c:99
+msgid "Drag to move face"
+msgstr "拖动以移动面"
+
+#: src/tools/shape.c:51 src/tools/shape.c:74
+msgid "Draw Shape"
+msgstr "绘制形状"
+
+#: src/gui/layers_panel.c:58
+msgid "Duplicate"
+msgstr "创建副本"
+
+#: src/gui/view_panel.c:54
+msgid "Edges"
+msgstr "边线"
+
+#: src/gui/app.c:87 src/gui/menu.c:130
+msgid "Edit"
+msgstr "编辑"
+
+#: src/gui/view_panel.c:40
+msgid "Effects"
+msgstr "效果"
+
+#: src/gui/material_panel.c:66
+msgid "Emission"
+msgstr "自发光"
+
+#: src/gui/settings.c:172
+msgid "Emulate 3 buttons with Alt"
+msgstr "用 Alt 模拟三键鼠标"
+
+#: src/gui/settings.c:173
+msgid "Emulate Middle Mouse with Alt+Left Mouse."
+msgstr "用 Alt + 鼠标左键模拟鼠标中键。"
+
+#: src/gui/light_panel.c:43
+msgid "Environment"
+msgstr "环境"
+
+#: src/formats/gltf.c:505
+msgid "Exclude hidden layers"
+msgstr "排除隐藏图层"
+
+#: src/gui/app.c:99 src/gui/export_panel.c:73 src/gui/menu.c:123 src/gui/render_panel.c:128
+msgid "Export"
+msgstr "导出"
+
+#: src/tools/extrude.c:254
+msgid "Extrude"
+msgstr "挤出"
+
+#: src/gui/menu.c:96
+msgid "File"
+msgstr "文件"
+
+#: src/gui/quit.c:24
+msgid "File Has Unsaved Changes"
+msgstr "文件有未保存的更改"
+
+#: src/gui/edit_panel.c:27
+msgid "Fill"
+msgstr "填充"
+
+#: src/goxel.c:1606
+msgid "Fills the selected box with the current color"
+msgstr "用当前颜色填充选中的边界框"
+
+#: src/goxel.c:1621
+msgid "Fills the selected voxels with the current color"
+msgstr "用当前颜色填充选中的体素"
+
+#: src/gui/menu.c:152
+msgid "Filters"
+msgstr "滤镜"
+
+#: src/gui/image_panel.c:26
+msgid "Fit to Content"
+msgstr "适配内容"
+
+#: src/gui/light_panel.c:33 src/gui/render_panel.c:121
+msgid "Fixed"
+msgstr "固定"
+
+#: src/tools/move.c:283
+msgid "Flip"
+msgstr "翻转"
+
+#: src/gui/render_panel.c:88
+msgid "Floor"
+msgstr "地面"
+
+#: src/gui/export_panel.c:62
+msgid "Format"
+msgstr "格式"
+
+#: src/gui/cameras_panel.c:60 src/gui/menu.c:145
+msgid "Front"
+msgstr "前视图"
+
+#: src/tools/fuzzy_select.c:113
+msgid "Fuzzy Select"
+msgstr "魔棒选择"
+
+#: src/gui/about.c:27
+msgid "GPL 3 License"
+msgstr "GPL 3 许可证"
+
+#: src/gui/view_panel.c:29 src/gui/view_panel.c:53
+msgid "Grid"
+msgstr "网格"
+
+#: src/gui/menu.c:162
+msgid "Help"
+msgstr "帮助"
+
+#: src/gui/view_panel.c:38
+msgid "Hide Box"
+msgstr "隐藏边界框"
+
+#: src/filters/colors.c:144
+msgid "Hue"
+msgstr "色相"
+
+#: src/gui/app.c:95 src/gui/layers_panel.c:70 src/gui/symmetry_panel.c:72
+msgid "Image"
+msgstr "图像"
+
+#: src/gui/menu.c:110
+msgid "Import"
+msgstr "导入"
+
+#: src/gui/settings.c:170
+msgid "Inputs"
+msgstr "输入"
+
+#: src/gui/light_panel.c:31 src/gui/render_panel.c:122 src/gui/render_panel.c:82
+msgid "Intensity"
+msgstr "强度"
+
+#: src/gui/settings.c:194
+msgid "Keymaps"
+msgstr "键位映射"
+
+#: src/gui/settings.c:131
+msgid "Language"
+msgstr "语言"
+
+#: src/tools/laser.c:103
+msgid "Laser"
+msgstr "激光"
+
+#: src/gui/symmetry_panel.c:71
+msgid "Layer"
+msgstr "图层"
+
+#: src/gui/app.c:88
+msgid "Layers"
+msgstr "图层"
+
+#: src/gui/cameras_panel.c:56 src/gui/menu.c:143
+msgid "Left"
+msgstr "左视图"
+
+#: src/gui/about.c:31
+msgid "Libraries:"
+msgstr "依赖库："
+
+#: src/gui/app.c:93 src/gui/render_panel.c:117
+msgid "Light"
+msgstr "光照"
+
+#: src/filters/colors.c:145
+msgid "Lightness"
+msgstr "明度"
+
+#: src/tools/line.c:178
+msgid "Line"
+msgstr "直线"
+
+#: src/gui/view_panel.c:61
+msgid "Marching Cubes"
+msgstr "Marching Cubes 曲面"
+
+#: src/gui/layers_panel.c:167 src/gui/render_panel.c:103
+msgid "Material"
+msgstr "材质"
+
+#: src/gui/app.c:92
+msgid "Materials"
+msgstr "材质"
+
+#: src/gui/debug_panel.c:29
+#, c-format
+msgid "Mem: %dM"
+msgstr "内存：%dM"
+
+#: src/gui/layers_panel.c:60
+msgid "Merge Down"
+msgstr "向下合并"
+
+#: src/gui/layers_panel.c:61
+msgid "Merge Visible"
+msgstr "合并可见图层"
+
+#: src/gui/material_panel.c:49
+msgid "Metallic"
+msgstr "金属度"
+
+#: src/filters/mirror.c:159
+msgid "Mirror"
+msgstr "镜像"
+
+#: src/gui/layers_panel.c:177
+msgid "Mode"
+msgstr "模式"
+
+#: src/tools/move.c:353
+msgid "Move"
+msgstr "移动"
+
+#: src/gui/debug_panel.c:28
+#, c-format
+msgid "Nb tiles: %d"
+msgstr "瓦片数：%d"
+
+#: src/gui/debug_panel.c:27
+#, c-format
+msgid "Nb volumes: %d"
+msgstr "体数据数：%d"
+
+#: src/gui/menu.c:97
+msgid "New"
+msgstr "新建"
+
+#: src/gui/render_panel.c:74 src/gui/render_panel.c:90
+msgid "None"
+msgstr "无"
+
+#: src/gui.cpp:517 src/gui/about.c:51 src/gui/about.c:68 src/gui/menu.c:44 src/gui/settings.c:209
+msgid "OK"
+msgstr "确定"
+
+#: src/gui/view_panel.c:42
+msgid "Occlusion"
+msgstr "环境光遮蔽"
+
+#: src/gui/snap_panel.c:49
+msgid "Offset"
+msgstr "偏移"
+
+#: src/gui/debug_panel.c:39
+msgid "On low memory"
+msgstr "释放低优先级内存"
+
+#: src/gui/material_panel.c:70
+msgid "Opacity"
+msgstr "不透明度"
+
+#: src/gui/menu.c:101
+msgid "Open"
+msgstr "打开"
+
+#: src/gui/menu.c:102
+msgid "Open Recent"
+msgstr "打开最近的文件"
+
+#: src/gui.cpp:1128 src/tools/move.c:308 src/tools/plane.c:94 src/tools/selection.c:224
+msgid "Origin"
+msgstr "原点"
+
+#: src/gui/cameras_panel.c:53 src/gui/menu.c:148
+msgid "Orthographic"
+msgstr "正交"
+
+#: src/gui/menu.c:118
+#, c-format
+msgid "Overwrite %s"
+msgstr "覆盖 %s"
+
+#: src/gui/edit_panel.c:34 src/gui/topbar.c:37
+msgid "Paint"
+msgstr "涂色"
+
+#: src/goxel.c:1915
+msgid "Paints the voxels"
+msgstr "为体素涂色"
+
+#: src/gui/app.c:86
+msgid "Palette"
+msgstr "调色板"
+
+#: src/gui/settings.c:182
+#, c-format
+msgid "Palettes: %s/palettes"
+msgstr "调色板目录：%s/palettes"
+
+#: src/gui/settings.c:62
+msgid "Pan"
+msgstr "平移"
+
+#: src/goxel.c:888
+msgid "Pan View"
+msgstr "平移视图"
+
+#: src/gui/edit_panel.c:44 src/gui/menu.c:135
+msgid "Paste"
+msgstr "粘贴"
+
+#: src/gui/settings.c:181
+msgid "Paths"
+msgstr "路径"
+
+#: src/gui/menu.c:148
+msgid "Perspective"
+msgstr "透视"
+
+#: src/tools/shape.c:132
+msgid "Planar"
+msgstr "平面"
+
+#: src/gui/render_panel.c:92 src/gui/snap_panel.c:37 src/tools/plane.c:118
+msgid "Plane"
+msgstr "平面"
+
+#: src/tools/move.c:253
+msgid "Position"
+msgstr "位置"
+
+#: src/gui/settings.c:183
+#, c-format
+msgid "Progs: %s/progs"
+msgstr "脚本程序目录：%s/progs"
+
+#: src/gui/menu.c:127 src/gui/quit.c:27
+msgid "Quit"
+msgstr "退出"
+
+#: src/gui/symmetry_panel.c:69 src/tools/move.c:320
+msgid "Recenter"
+msgstr "重新居中"
+
+#: src/tools/rect_select.c:145
+msgid "Rectangle Select"
+msgstr "矩形选择"
+
+#: src/gui/menu.c:133
+msgid "Redo"
+msgstr "重做"
+
+#: src/tools/rect_select.c:62 src/tools/selection.c:89
+msgid "Remove from Selection"
+msgstr "从选区移除"
+
+#: src/gui/app.c:97
+msgid "Render"
+msgstr "渲染"
+
+#: src/filters/colors.c:160 src/gui/cameras_panel.c:63 src/gui/menu.c:149
+msgid "Reset"
+msgstr "重置"
+
+#: src/image.c:995
+msgid "Resizes the image to fit the layers"
+msgstr "调整图像大小以适配所有图层"
+
+#: src/formats/wavefront.c:257
+msgid "Resolution"
+msgstr "分辨率"
+
+#: src/gui/render_panel.c:57
+msgid "Restart"
+msgstr "重新开始"
+
+#: src/gui/cameras_panel.c:57 src/gui/menu.c:144
+msgid "Right"
+msgstr "右视图"
+
+#: src/gui/settings.c:62
+msgid "Rotate"
+msgstr "旋转"
+
+#: src/goxel.c:889
+msgid "Rotate View"
+msgstr "旋转视图"
+
+#: src/tools/move.c:262 src/tools/plane.c:99
+msgid "Rotation"
+msgstr "旋转"
+
+#: src/gui/material_panel.c:50
+msgid "Roughness"
+msgstr "粗糙度"
+
+#: src/gui/render_panel.c:48
+msgid "Samples"
+msgstr "采样数"
+
+#: src/filters/colors.c:146
+msgid "Saturation"
+msgstr "饱和度"
+
+#: src/gui/menu.c:98 src/gui/render_panel.c:67
+msgid "Save"
+msgstr "保存"
+
+#: src/gui/menu.c:100
+msgid "Save As"
+msgstr "另存为"
+
+#: src/formats/gltf.c:503
+msgid "Save colors as vertex attribute"
+msgstr "将颜色保存为顶点属性"
+
+#: src/gui/settings.c:161 src/tools/move.c:291
+msgid "Scale"
+msgstr "缩放"
+
+#: src/gui/menu.c:156
+msgid "Scripts"
+msgstr "脚本"
+
+#: src/gui/about.c:67
+#, c-format
+msgid "See some examples at %s."
+msgstr "可在 %s 查看一些示例。"
+
+#: src/tools/extrude.c:231 src/tools/fuzzy_select.c:99
+msgid "Select by Color"
+msgstr "按颜色选择"
+
+#: src/tools/selection.c:258
+msgid "Selection"
+msgstr "选区"
+
+#: src/gui/snap_panel.c:40
+msgid "Selection (In)"
+msgstr "选区内"
+
+#: src/gui/snap_panel.c:41
+msgid "Selection (Out)"
+msgstr "选区外"
+
+#: src/tools.c:129
+msgid "Set"
+msgstr "设置"
+
+#: src/tools/plane.c:41
+msgid "Set the Plane"
+msgstr "设定平面"
+
+#: src/gui/menu.c:136 src/gui/menu.c:137
+msgid "Settings"
+msgstr "设置"
+
+#: src/gui/view_panel.c:55
+msgid "Shadeless"
+msgstr "无光照"
+
+#: src/gui/light_panel.c:37
+msgid "Shadow"
+msgstr "阴影"
+
+#: src/gui/layers_panel.c:79 src/tools.c:154 src/tools/shape.c:138
+msgid "Shape"
+msgstr "形状"
+
+#: src/gui/settings.c:186
+msgid "Shortcuts"
+msgstr "快捷键"
+
+#: src/gui/debug_panel.c:32
+msgid "Show wireframe"
+msgstr "显示线框"
+
+#: src/formats/gltf.c:506
+msgid "Simplify"
+msgstr "简化网格"
+
+#: src/formats/png.c:48 src/gui.cpp:1133 src/gui/render_panel.c:33 src/tools.c:175 src/tools/selection.c:233
+msgid "Size"
+msgstr "尺寸"
+
+#: src/gui/render_panel.c:78
+msgid "Sky"
+msgstr "天空"
+
+#: src/gui/view_panel.c:65
+msgid "Smooth"
+msgstr "平滑"
+
+#: src/gui/view_panel.c:47
+msgid "Smoothness"
+msgstr "平滑度"
+
+#: src/gui/app.c:89
+msgid "Snap"
+msgstr "吸附"
+
+#: src/tools.c:144
+msgid "Sphere"
+msgstr "球体"
+
+#: src/gui/render_panel.c:51
+msgid "Start"
+msgstr "开始"
+
+#: src/gui/about.c:64
+msgid "Starting from version 0.12.0 Goxel adds experimental support for javascript plugins."
+msgstr "从 0.12.0 版本起，Goxel 实验性地支持 JavaScript 插件。"
+
+#: src/tools/shape.c:132
+msgid "Stay on original plane"
+msgstr "保持在原始平面"
+
+#: src/gui/render_panel.c:53
+msgid "Stop"
+msgstr "停止"
+
+#: src/gui/topbar.c:36 src/tools.c:131
+msgid "Sub"
+msgstr "减去"
+
+#: src/goxel.c:1906
+msgid "Subtract to the voxels"
+msgstr "减去体素"
+
+#: src/goxel.c:1666
+msgid "Subtracts selected area from the mask"
+msgstr "从遮罩中减去选中区域"
+
+#: src/gui/render_panel.c:128
+msgid "Success"
+msgstr "渲染完成"
+
+#: src/goxel.c:1885
+msgid "Switches the mode (add/subtract/paint)"
+msgstr "切换模式（添加/减去/涂色）"
+
+#: src/goxel.c:1789
+msgid "Switches the projection (perspective/orthographic)"
+msgstr "切换投影方式（透视/正交）"
+
+#: src/gui/app.c:90
+msgid "Symmetry"
+msgstr "对称"
+
+#: src/gui/debug_panel.c:42
+msgid "Test release"
+msgstr "测试释放资源"
+
+#: src/gui/settings.c:155
+msgid "Theme"
+msgstr "主题"
+
+#: src/tools/extrude.c:235 src/tools/fuzzy_select.c:103
+msgid "Threshold"
+msgstr "阈值"
+
+#: src/gui/app.c:85
+msgid "Tools"
+msgstr "工具"
+
+#: src/gui/cameras_panel.c:61 src/gui/menu.c:146
+msgid "Top"
+msgstr "顶视图"
+
+#: src/gui/view_panel.c:59
+msgid "Transparent"
+msgstr "透明"
+
+#: src/formats/png.c:64
+msgid "Transparent Background"
+msgstr "透明背景"
+
+#: src/gui/settings.c:148
+msgid "UI"
+msgstr "界面"
+
+#: src/gui/menu.c:132
+msgid "Undo"
+msgstr "撤销"
+
+#: src/gui/render_panel.c:76
+msgid "Uniform"
+msgstr "纯色"
+
+#: src/gui/layers_panel.c:142
+msgid "Unlink"
+msgstr "解除链接"
+
+#: src/image.c:869
+msgid "Unlinks the selected layer from its parent"
+msgstr "解除所选图层与其父图层的链接"
+
+#: src/formats/wavefront.c:235
+msgid "Use +Y up convention"
+msgstr "使用 +Y 朝上约定"
+
+#: src/formats/gltf.c:502
+msgid "Vertex Color"
+msgstr "顶点颜色"
+
+#: src/gui/app.c:91 src/gui/menu.c:141
+msgid "View"
+msgstr "视图"
+
+#: src/tools/plane.c:87
+msgid "Visible"
+msgstr "可见"
+
+#: src/formats/gltf.c:504
+msgid "Visible Only"
+msgstr "仅可见"
+
+#: src/gui/layers_panel.c:147 src/gui/layers_panel.c:75 src/gui/snap_panel.c:36 src/gui/symmetry_panel.c:70
+msgid "Volume"
+msgstr "体数据"
+
+#: src/gui/render_panel.c:72
+msgid "World"
+msgstr "世界"
+
+#: src/filters/wrap.c:187
+msgid "Wrap voxels"
+msgstr "环绕体素"
+
+#: src/formats/wavefront.c:235
+msgid "Y Up"
+msgstr "Y 轴朝上"
+
+#: src/goxel.c:890 src/gui/settings.c:62
+msgid "Zoom"
+msgstr "缩放"
+

@@ -154,7 +154,7 @@ static int gui(filter_t *filter)
     should_wrap = wrap_box(&axis, &sign);
 
     gui_checkbox(
-        "Current layer only",
+        _("Current layer only"),
         &wrap->current_only,
         "If checked, only voxels on the current layer will be wrapped.\n"
         "If unchecked, voxels on all layers will be wrapped."

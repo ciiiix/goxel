@@ -75,7 +75,7 @@ def list_files(group):
     for root, dirs, files in os.walk("data/%s" % group):
         for f in files:
             if any(f.endswith('.' + x) for x in TYPES):
-                ret.append(os.path.join(root, f))
+                ret.append(os.path.join(root, f).replace('\\', '/'))
     return sorted(ret, key=lambda x: x.upper())
 
 def encode_str(data):
@@ -104,13 +104,15 @@ def encode_bin(data):
 
 def create_file(f):
     data = open(f, 'rb').read()
-    size = len(data)
     name = f.replace('/', '_').replace('.', '_').replace('-', '_')
     ext = f.split(".")[-1]
     if TYPES[ext]['text']:
-        size += 1 # So that we NULL terminate the string.
+        # Normalize CRLF so that generated C string literals stay portable.
+        data = data.replace(b'\r\n', b'\n').replace(b'\r', b'\n')
+        size = len(data) + 1 # So that we NULL terminate the string.
         data = encode_str(data)
     else:
+        size = len(data)
         data = encode_bin(data)
     return File(f, name, data, size)
 
@@ -121,7 +123,7 @@ for group in GROUPS:
         files.append(create_file(f))
     if not files:
         continue
-    out = open("src/assets/%s.inl" % group, "w")
+    out = open("src/assets/%s.inl" % group, "w", encoding="utf-8", newline="\n")
     print(HEADER, file=out)
     for f in files:
         print(TEMPLATE.format(**f._asdict()), file=out)

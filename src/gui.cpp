@@ -403,10 +403,18 @@ static void load_fonts_texture()
         0xE660, 0xE6FF,
         0
     };
+    const ImWchar range_cjk[] = {
+        0x2000, 0x206F, // General Punctuation
+        0x3000, 0x303F, // CJK Symbols and Punctuation
+        0x4E00, 0x9FFF, // CJK Unified Ideographs
+        0xFF00, 0xFFEF, // Halfwidth and Fullwidth Forms
+        0
+    };
 
     io.Fonts->Clear();
     add_font("asset://data/fonts/DejaVuSans.ttf", ranges, false);
     add_font("asset://data/fonts/goxel-font.ttf", range_user, true);
+    add_font("asset://data/fonts/NotoSansSC-subset.ttf", range_cjk, true);
 
     #if 0
     conf.MergeMode = true;

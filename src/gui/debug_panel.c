@@ -24,22 +24,22 @@ void gui_debug_panel(void)
 
     gui_text("FPS: %d", (int)round(goxel.fps));
     volume_get_global_stats(&stats);
-    gui_text("Nb volumes: %d", stats.nb_volumes);
-    gui_text("Nb tiles: %d", stats.nb_tiles);
-    gui_text("Mem: %dM", (int)(stats.mem / (1 << 20)));
+    gui_text(_("Nb volumes: %d"), stats.nb_volumes);
+    gui_text(_("Nb tiles: %d"), stats.nb_tiles);
+    gui_text(_("Mem: %dM"), (int)(stats.mem / (1 << 20)));
 
     if (!DEFINED(GLES2)) {
-        gui_checkbox_flag("Show wireframe", &goxel.view_effects,
+        gui_checkbox_flag(_("Show wireframe"), &goxel.view_effects,
                           EFFECT_WIREFRAME, NULL);
     }
 
-    if (gui_button("Clear undo history", -1, 0)) {
+    if (gui_button(_("Clear undo history"), -1, 0)) {
         image_history_resize(goxel.image, 0);
     }
-    if (gui_button("On low memory", -1, 0)) {
+    if (gui_button(_("On low memory"), -1, 0)) {
         goxel_on_low_memory();
     }
-    if (gui_button("Test release", -1, 0)) {
+    if (gui_button(_("Test release"), -1, 0)) {
         goxel.request_test_graphic_release = true;
     }
 

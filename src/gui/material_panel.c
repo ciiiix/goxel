@@ -59,7 +59,7 @@ void gui_material_panel(void)
     emission_e = max3(mat->emission[0], mat->emission[1], mat->emission[2]);
     emission = base_color_e ? emission_e / base_color_e : 0;
 
-    if (gui_color_small_f3("Color", mat->base_color)) {
+    if (gui_color_small_f3(_("Color"), mat->base_color)) {
         vec3_mul(mat->base_color, emission, mat->emission);
     }
 

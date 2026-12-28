@@ -167,10 +167,10 @@ int gui_settings_popup(void *data)
 
     } gui_section_end();
 
-    if (gui_section_begin("Inputs", GUI_SECTION_COLLAPSABLE_CLOSED)) {
+    if (gui_section_begin(_("Inputs"), GUI_SECTION_COLLAPSABLE_CLOSED)) {
         val = goxel.emulate_three_buttons_mouse == KEY_LEFT_ALT;
         if (gui_checkbox(_("Emulate 3 buttons with Alt"), &val,
-                         "Emulate Middle Mouse with Alt+Left Mouse.")) {
+                         _("Emulate Middle Mouse with Alt+Left Mouse."))) {
             goxel.emulate_three_buttons_mouse = val ? KEY_LEFT_ALT : 0;
             gesture_set_emulate_three_buttons_mouse(
                     goxel.emulate_three_buttons_mouse);
@@ -179,8 +179,8 @@ int gui_settings_popup(void *data)
     } gui_section_end();
 
     if (gui_section_begin(_("Paths"), GUI_SECTION_COLLAPSABLE_CLOSED)) {
-        gui_text("Palettes: %s/palettes", sys_get_user_dir());
-        gui_text("Progs: %s/progs", sys_get_user_dir());
+        gui_text(_("Palettes: %s/palettes"), sys_get_user_dir());
+        gui_text(_("Progs: %s/progs"), sys_get_user_dir());
     } gui_section_end();
 
     if (gui_section_begin(_("Shortcuts"), GUI_SECTION_COLLAPSABLE_CLOSED)) {
@@ -191,7 +191,7 @@ int gui_settings_popup(void *data)
         gui_columns(1);
     } gui_section_end();
 
-    if (gui_section_begin("Keymaps", GUI_SECTION_COLLAPSABLE_CLOSED)) {
+    if (gui_section_begin(_("Keymaps"), GUI_SECTION_COLLAPSABLE_CLOSED)) {
         gui_columns(3);
         gui_separator();
         for (i = 0; i < arrlen(goxel.keymaps); i++) {
