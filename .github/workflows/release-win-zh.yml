@@ -20,14 +20,14 @@ jobs:
 
       - uses: msys2/setup-msys2@v2
         with:
-          msystem: MINGW64
+          msystem: UCRT64
           update: true
           install: >-
-            mingw-w64-x86_64-gcc
-            mingw-w64-x86_64-glfw
-            mingw-w64-x86_64-libtre-git
-            mingw-w64-x86_64-libpng
-            scons
+            mingw-w64-ucrt-x86_64-gcc
+            mingw-w64-ucrt-x86_64-glfw
+            mingw-w64-ucrt-x86_64-libtre
+            mingw-w64-ucrt-x86_64-libpng
+            mingw-w64-ucrt-x86_64-scons
             make
             git
             zip

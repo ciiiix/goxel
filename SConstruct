@@ -111,8 +111,9 @@ if target_os == 'posix':
         sources.append('ext_src/nfd/nfd_gtk.cpp')
 
 
-# Windows compilation support.
-if target_os == 'msys' or target_os == 'cygwin':
+# Windows compilation support (MSYS2 MINGW64 / UCRT64, or Cygwin).
+if (target_os == 'msys' or target_os == 'cygwin' or
+        os.environ.get('MSYSTEM') in ('MINGW64', 'UCRT64')):
     env.Append(CXXFLAGS=['-Wno-attributes', '-Wno-unused-variable',
                          '-Wno-unused-function'])
     env.Append(CCFLAGS=['-Wno-error=address']) # To remove if possible.
