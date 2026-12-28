@@ -33,6 +33,9 @@ jobs:
             zip
 
       - name: Build Goxel (release)
+        env:
+          CC: gcc
+          CXX: g++
         run: make release
 
       - name: Package zh_CN Windows zip
