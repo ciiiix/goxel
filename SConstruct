@@ -38,7 +38,11 @@ if target_os == 'posix':
     )
 
 
-env = Environment(variables=vars, ENV=os.environ)
+# Under MSYS2 use the MinGW GCC toolchain instead of auto-detecting MSVC.
+msys2_tools = (['gcc', 'g++', 'ar']
+               if os.environ.get('MSYSTEM') in ('MINGW64', 'UCRT64')
+               else None)
+env = Environment(variables=vars, ENV=os.environ, tools=msys2_tools)
 conf = env.Configure()
 
 if env['mode'] == 'analyze':
